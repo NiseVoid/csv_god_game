@@ -1,0 +1,20 @@
+id,name,icon
+bevy,Bevy,bevy.png
+text,text,letter_t.png
+b_text,bevy_text,bevy.png
+b_ui,bevy_ui,bevy.png
+b_feathers,bevy_feathers,bevy.png
+llm,LLM,robot.png
+bavy,Bavy,bavy.png
+slop,AI slop,bavy.png
+dead_internet,dead internet theory,skull.png
+super,super,power.png
+super_bevy,super Bevy,super_bevy.png
+hyper_bevy,hyper Bevy,super_bevy.png
+super_bavy,super Bavy,super_bavy.png
+type_crime,type crimes,crime.png
+type_crime2,"type crimes
+against humanity",crime.png
+off-topic,off-topic,hashtag.png
+problem_capitalism,"'Es problemas
+es elcapitalismo'",money.png
